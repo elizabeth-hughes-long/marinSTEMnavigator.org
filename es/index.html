@@ -438,7 +438,7 @@ Apoya el proyecto con $1
 <div class="msn-fb-panel" hidden>
 <label for="msn-fb-text">¿Qué encontraste o qué crees que falta?</label>
 <textarea id="msn-fb-text" rows="4"></textarea>
-<p class="msn-fb-note">Por favor no incluyas tu nombre, tu escuela ni tu correo electrónico.</p>
+<p class="msn-fb-note">Por favor, no incluyas tu nombre, tu escuela ni tu correo electrónico.</p>
 <button type="button" class="msn-fb-send">Enviar</button>
 <span class="msn-fb-status" role="status"></span>
 </div>
@@ -452,6 +452,7 @@ Apoya el proyecto con $1
 // so prices, dates, grades, and links are fixed once and show up in both languages.
 // This page shows desc_es and status_es. If a listing has no Spanish text yet,
 // it falls back to the English text instead of hiding the listing.
+// A listing can also carry cost_es or type_es when its cost or type wording is one the tables below do not know.
  
 // Cost labels: the numbers stay as they are in data.js, only the words are swapped.
 const COST_ES=[[/^Free to apply$/,"Solicitud gratuita"],[/^Free - Low$/,"Gratis o bajo costo"],[/^Free$/,"Gratis"],
@@ -471,7 +472,7 @@ const MONTH_ES={Jan:"ene",Feb:"feb",Mar:"mar",Apr:"abr",May:"may",Jun:"jun",Jul:
 function verifiedEs(v){const p=String(v||"").split(" ");return (MONTH_ES[p[0]]||p[0])+(p[1]?" "+p[1]:"")}
  
 const OPPORTUNITIES=(typeof MSN_DATA!=="undefined")?MSN_DATA.map(o=>{
-const c=Object.assign({},o,{desc:o.desc_es||o.desc_en,statusText:o.status?(o.status_es||o.status):"",typeText:typeEs(o.type),costText:costEs(o.cost)});
+const c=Object.assign({},o,{desc:o.desc_es||o.desc_en,statusText:o.status?(o.status_es||o.status):"",typeText:o.type_es||typeEs(o.type),costText:o.cost_es||costEs(o.cost)});
 // The calendar add-on reads calendar.label, so hand it the Spanish label when there is one.
 if(o.calendar&&o.calendar.label_es){c.calendar=Object.assign({},o.calendar,{label:o.calendar.label_es})}
 return c}):[];
