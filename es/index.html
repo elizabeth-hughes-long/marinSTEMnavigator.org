@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Marin STEM Navigator | Oportunidades STEM para estudiantes del Condado de Marin</title>
-<meta name="description" content="Recurso gratuito que conecta a estudiantes del Condado de Marin con oportunidades STEM, pasantías, competencias y programas. Hecho por una estudiante, para estudiantes. marinSTEMnavigator.org">
+<meta name="description" content="Descubre oportunidades en ciencia, tecnología, ingeniería y matemáticas (STEM) para estudiantes del condado de Marin y más allá. Recurso gratuito creado por una estudiante, para estudiantes. marinSTEMnavigator.org">
 <link rel="canonical" href="https://marinstemnavigator.org/es/">
 <link rel="alternate" hreflang="en" href="https://marinstemnavigator.org/">
 <link rel="alternate" hreflang="es" href="https://marinstemnavigator.org/es/">
@@ -12,14 +12,14 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Marin STEM Navigator">
 <meta property="og:title" content="Marin STEM Navigator">
-<meta property="og:description" content="Oportunidades STEM, pasantías y competencias gratuitas para estudiantes del Condado de Marin. Hecho por una estudiante, para estudiantes.">
+<meta property="og:description" content="Oportunidades gratuitas en ciencia, tecnología, ingeniería y matemáticas (STEM) para estudiantes del condado de Marin. Creado por una estudiante, para estudiantes.">
 <meta property="og:url" content="https://marinstemnavigator.org/es/">
 <meta property="og:image" content="https://marinstemnavigator.org/hero.jpg">
 <meta property="og:locale" content="es_ES">
 <meta property="og:locale:alternate" content="en_US">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Marin STEM Navigator">
-<meta name="twitter:description" content="Oportunidades STEM, pasantías y competencias gratuitas para estudiantes del Condado de Marin.">
+<meta name="twitter:description" content="Oportunidades gratuitas en ciencia, tecnología, ingeniería y matemáticas (STEM) para estudiantes del condado de Marin.">
 <meta name="twitter:image" content="https://marinstemnavigator.org/hero.jpg">
 <link rel="icon" type="image/x-icon" href="../favicon.ico?v=3">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png?v=3">
@@ -299,6 +299,8 @@ footer a:hover{color:white}
 .translation-note a{color:var(--stem-cyan);text-decoration:none}
 .translation-note a:hover{text-decoration:underline}
 @media(max-width:640px){.translation-note{padding:1rem 1.25rem;font-size:12.5px}}
+/* Spanish page only: category names are longer, so let the badge wrap instead of squeezing the program name */
+.badge{white-space:normal;max-width:50%;text-align:center;line-height:1.35}
 </style>
 </head>
 <body>
@@ -313,7 +315,7 @@ footer a:hover{color:white}
 <a href="../teachers.html">Maestros</a>
 <span class="lang-switch"><a href="../">EN</a> &middot; <span class="lang-active">ES</span></span>
 </div>
-<a href="mailto:navigate@marinstemnavigator.org" class="nav-cta" aria-label="Enviar un programa"><span class="cta-full" aria-hidden="true">Enviar un programa</span><span class="cta-short" aria-hidden="true">Enviar</span></a>
+<a href="mailto:navigate@marinstemnavigator.org" class="nav-cta" aria-label="Sugerir un programa"><span class="cta-full" aria-hidden="true">Sugerir un programa</span><span class="cta-short" aria-hidden="true">Sugerir</span></a>
 <button type="button" class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Abrir menú"><span></span><span></span><span></span></button>
 </div>
 </nav>
@@ -329,14 +331,15 @@ footer a:hover{color:white}
 </h1>
 <div class="hero-divider"><div class="hero-divider-line"></div><div class="hero-divider-dot"></div></div>
 <p class="hero-tagline">Caminos reales. Oportunidades reales.</p>
-<p class="hero-tagline-accent">Locales y más allá.</p>
+<p class="hero-tagline-accent">En Marin y más allá.</p>
 </div>
 </div>
 <div class="hero-credit">Foto: Elizabeth, luz prismática</div>
 </header>
  
 <div class="mission">
-<strong style="color:white;">Mi misión:</strong> Conectar a cada estudiante motivado del Condado de Marin, sin importar su escuela, sus ingresos o sus contactos, con oportunidades que pueden cambiar su trayectoria. ¿Conoces un programa que me falta? Escribe a <a href="mailto:navigate@marinstemnavigator.org" style="color:var(--stem-cyan);text-decoration:none;">navigate@marinstemnavigator.org</a>
+<span style="display:block;color:white;margin-bottom:0.4rem;">Descubre oportunidades en ciencia, tecnología, ingeniería y matemáticas (STEM) para estudiantes del condado de Marin y más allá.</span>
+<strong style="color:white;">Mi misión:</strong> Conectar a todos los estudiantes del condado de Marin que tengan ganas de aprender y superarse, sin importar la escuela a la que asistan, la situación económica de sus familias o sus contactos personales, con oportunidades que puedan cambiar su futuro. ¿Conoces algún programa que debería incluir? Escríbeme a <a href="mailto:navigate@marinstemnavigator.org" style="color:var(--stem-cyan);text-decoration:none;">navigate@marinstemnavigator.org</a>
 </div>
  
 <div class="controls">
@@ -347,7 +350,7 @@ footer a:hover{color:white}
 </div>
 <div class="age-toggle" role="group" aria-label="Filtrar por grado">
 <button class="age-btn active" data-age="all" aria-pressed="true" onclick="setAge(this)">Todos los grados</button>
-<button class="age-btn" data-age="middle" aria-pressed="false" onclick="setAge(this)">Intermedia (6-8)</button>
+<button class="age-btn" data-age="middle" aria-pressed="false" onclick="setAge(this)">Escuela intermedia (6-8)</button>
 <button class="age-btn" data-age="early" aria-pressed="false" onclick="setAge(this)">Preparatoria (9-10)</button>
 <button class="age-btn" data-age="upper" aria-pressed="false" onclick="setAge(this)">Preparatoria (11-12)</button>
 </div>
@@ -356,8 +359,8 @@ footer a:hover{color:white}
 </div>
  
 <main class="content" id="local">
-<h2 class="directory-heading">Explora oportunidades de STEM</h2>
-<p class="directory-note">Una fecha de &ldquo;Revisado&rdquo; significa que ese mes confirmé esa información en el sitio web de la propia organización. Las tarjetas sin fecha aún no se han revisado. Confirma siempre los detalles en la página oficial antes de solicitar. La mayoría de los sitios de los programas están en inglés.</p>
+<h2 class="directory-heading">Explora oportunidades en STEM</h2>
+<p class="directory-note">La fecha de verificación indica el mes en que confirmé la información directamente en el sitio web oficial de la organización. Los programas que no tienen fecha de verificación aún no han sido verificados. Confirma siempre los requisitos, las fechas y los demás detalles en el sitio web oficial antes de presentar tu solicitud. Ten en cuenta que la mayoría de estos sitios están en inglés.</p>
 <div class="result-count" id="result-count"></div>
 <div id="output"></div>
 </main>
@@ -367,9 +370,9 @@ footer a:hover{color:white}
 <div class="national-header">
 <span class="national-eyebrow">Programas nacionales y competitivos</span>
 <h2>Programas de verano por los que vale la pena viajar</h2>
-<p>Programas de introducción a las academias militares, programas de agencias federales y competencias nacionales. Te seleccionan por lo que sabes hacer, no por lo que puedes pagar. Varios cobran una cuota de participación o de viaje, indicada en cada tarjeta, y la mayoría ofrece ayuda según la necesidad económica.</p>
+<p>Programas de introducción a las academias militares, programas de agencias federales y competencias nacionales. Te seleccionan por lo que sabes hacer, no por lo que puedes pagar. Algunos programas tienen costos de participación o de viaje, indicados en cada tarjeta, y varios ofrecen ayuda económica según las necesidades de cada familia. Consulta los detalles de cada programa.</p>
 <div style="margin-top:1rem;padding:0.85rem 1.1rem;background:rgba(232,160,32,0.13);border-left:3px solid var(--gold);border-radius:0 8px 8px 0;font-size:12.5px;color:rgba(255,255,255,0.85);line-height:1.65;">
-<strong style="color:var(--gold);">Selectivos, no en venta.</strong> Estos no son las &ldquo;academias de liderazgo&rdquo; de $3,000 que se anuncian en las revistas de preparación universitaria, donde el único requisito de admisión es un depósito. Cada uno lo opera el gobierno de EE. UU., una academia militar federal o una institución de investigación reconocida, y la admisión se decide por mérito. Algunos aun así cuestan dinero. Revisa cada tarjeta.
+<strong style="color:var(--gold);">Programas selectivos, no oportunidades que se compran.</strong> Estos programas se diferencian de las costosas academias privadas de liderazgo en las que basta con pagar para ser admitido. Los organizan agencias del gobierno de Estados Unidos, academias militares federales o instituciones de investigación reconocidas. La admisión se basa en el mérito.
 </div>
 </div>
 <button type="button" class="national-btn" onclick="showNational()">Ver todos los programas nacionales &uarr;</button>
@@ -388,7 +391,7 @@ footer a:hover{color:white}
 <div class="teaser-card"><div class="teaser-card-name">MIT OpenCourseWare</div><div class="teaser-card-detail">Más de 2,500 cursos &bull; Gratis</div></div>
 <div class="teaser-card"><div class="teaser-card-name">Harvard (CS50 y más)</div><div class="teaser-card-detail">Más de 600 cursos &bull; Gratis</div></div>
 <div class="teaser-card"><div class="teaser-card-name">Stanford Online</div><div class="teaser-card-detail">IA, ingeniería &bull; Gratis o de pago</div></div>
-<div class="teaser-card"><div class="teaser-card-name">edX y Coursera</div><div class="teaser-card-detail">Miles de cursos &bull; Gratis como oyente</div></div>
+<div class="teaser-card"><div class="teaser-card-name">edX y Coursera</div><div class="teaser-card-detail">Miles de cursos &bull; Acceso gratuito como oyente</div></div>
 </div>
 <a href="../courses.html" class="courses-btn">Explora la guía completa (en inglés) &rarr;</a>
 </div>
@@ -396,22 +399,23 @@ footer a:hover{color:white}
  
 <section class="submit-section">
 <div class="submit-inner">
-<h2>¿Conoces un programa que me falta?</h2>
+<h2>¿Conoces algún programa que debería incluir?</h2>
 <p>Esta guía la mantiene una estudiante. Si conoces una oportunidad de STEM, una pasantía, una competencia o un recurso local que los jóvenes de Marin deberían conocer, ¡avísame!</p>
-<a href="mailto:navigate@marinstemnavigator.org" class="submit-btn">Enviar una oportunidad &rarr;</a>
+<a href="mailto:navigate@marinstemnavigator.org" class="submit-btn">Sugerir una oportunidad &rarr;</a>
 </div>
 </section>
  
 <div class="translation-note">
-<strong style="color:white;">¿Encontraste un error de traducción?</strong> Esta página se tradujo al español para que el sitio sea útil para más familias. Si ves algo que se puede mejorar, escríbeme a <a href="mailto:navigate@marinstemnavigator.org">navigate@marinstemnavigator.org</a>. Quiero que esta página sirva a todas las familias del Condado de Marin.
+<p><strong style="color:white;">¿Encontraste algún error de traducción?</strong> Esta versión en español se creó para que más estudiantes y familias puedan acceder a estas oportunidades. Si encuentras algún error o tienes sugerencias para mejorarla, escríbeme a <a href="mailto:navigate@marinstemnavigator.org">navigate@marinstemnavigator.org</a>. Quiero que este recurso sea útil y accesible para todas las familias del condado de Marin.</p>
+<p style="margin-top:0.6rem;"><strong style="color:white;">¿Necesitas ayuda con las páginas en inglés?</strong> Puedes utilizar la función de traducción de Google Chrome, Safari o Microsoft Edge para consultar los sitios web de los programas en español. Si tienes dudas sobre los requisitos o el proceso de solicitud, comunícate directamente con la organización que ofrece el programa.</p>
 </div>
  
 <div class="donate-bar">
 <div class="donate-inner">
-<p>Este sitio es gratis, no tiene anuncios y lo mantiene una estudiante. El alojamiento web cuesta dinero de verdad. Si esta página te ayudó a encontrar algo útil, puedes apoyarla con literalmente un dólar.</p>
+<p>Este sitio es gratuito, no contiene publicidad y lo mantiene una estudiante. Mantenerlo en funcionamiento tiene un costo. Si esta página te ayudó a encontrar una oportunidad, puedes apoyar el proyecto con tan solo un dólar.</p>
 <a class="donate-btn" href="https://buy.stripe.com/aFa6oH6SK2GJf8O74G6kg01" target="_blank" rel="noopener">
 💳
-Apoya con $1
+Apoya el proyecto con $1
 </a>
 <div class="donate-label">¿Preguntas o comentarios? <a href="mailto:navigate@marinstemnavigator.org">navigate@marinstemnavigator.org</a> &nbsp;|&nbsp; Pago seguro con Stripe (página en inglés).</div>
 </div>
@@ -420,8 +424,8 @@ Apoya con $1
 <section class="about-section">
 <div class="about-inner">
 <div class="about-avatar">E</div>
-<h2>Hecho por una estudiante, para estudiantes.</h2>
-<p>Hola, soy Elizabeth, estudiante de Terra Linda High School (generación 2030). Hice este sitio porque los estudiantes que encuentran estos programas casi siempre son los que por casualidad conocían a alguien. Si tienes curiosidad y ganas de llegar más lejos, deberías poder encontrar tu siguiente paso sin necesitar los contactos adecuados.</p>
+<h2>Creado por una estudiante, para estudiantes.</h2>
+<p>Hola, soy Elizabeth, estudiante de Terra Linda High School, generación 2030. Creé este sitio porque muchas veces los estudiantes descubren estas oportunidades simplemente porque conocen a alguien que les habla de ellas. Creo que todos los estudiantes que tienen curiosidad, motivación y ganas de superarse deberían poder encontrar su próximo paso, sin depender de sus contactos personales.</p>
 </div>
 </section>
  
@@ -432,7 +436,7 @@ Apoya con $1
 <div class="msn-feedback">
 <button type="button" class="msn-fb-open">¿Encontraste algo útil? Cuéntanos &rarr;</button>
 <div class="msn-fb-panel" hidden>
-<label for="msn-fb-text">¿Qué encontraste, o qué falta?</label>
+<label for="msn-fb-text">¿Qué encontraste o qué crees que falta?</label>
 <textarea id="msn-fb-text" rows="4"></textarea>
 <p class="msn-fb-note">Por favor no incluyas tu nombre, tu escuela ni tu correo electrónico.</p>
 <button type="button" class="msn-fb-send">Enviar</button>
@@ -450,7 +454,7 @@ Apoya con $1
 // it falls back to the English text instead of hiding the listing.
  
 // Cost labels: the numbers stay as they are in data.js, only the words are swapped.
-const COST_ES=[[/^Free to apply$/,"Solicitar es gratis"],[/^Free - Low$/,"Gratis o bajo costo"],[/^Free$/,"Gratis"],
+const COST_ES=[[/^Free to apply$/,"Solicitud gratuita"],[/^Free - Low$/,"Gratis o bajo costo"],[/^Free$/,"Gratis"],
 [/^Paid: /,"Te pagan: "],[/^Paid$/,"Te pagan"],[/up to /,"hasta "],[/^Low cost/,"Bajo costo"],
 [/^(\S+) application fee, unpaid$/,"Cuota de solicitud de $1, sin pago"],
 [/^Stage 1 free, then /,"Etapa 1 gratis, luego "],[/ first student, less after$/," el primer estudiante, menos los siguientes"],
@@ -461,7 +465,7 @@ const COST_ES=[[/^Free to apply$/,"Solicitar es gratis"],[/^Free - Low$/,"Gratis
 [/^Ticketed$/,"Con boleto"],[/^Check site$/,"Consulta el sitio"],[/ \+ travel$/," + viaje"]];
 function costEs(c){let s=String(c||"");COST_ES.forEach(p=>{s=s.replace(p[0],p[1])});return s}
 // Type labels are translated piece by piece, so "Museum / program" works without its own entry.
-const TYPE_ES={"flight experience":"Experiencia de vuelo","program":"Programa","scholarship":"Beca","museum":"Museo","field trip":"Excursión","remote":"A distancia","competition":"Competencia","club":"Club","launch site":"Sitio de lanzamiento","internship":"Pasantía","school program":"Programa escolar","paid job":"Trabajo pagado","tour":"Recorrido","summer program":"Programa de verano","paid research internship":"Pasantía de investigación pagada","festival":"Festival","volunteer":"Voluntariado","exhibit":"Exhibición","conference":"Conferencia","challenge":"Reto","outreach":"Divulgación","paid summer program":"Programa de verano pagado","volunteer program":"Programa de voluntariado","paid internship":"Pasantía pagada","academy preview":"Vistazo a la academia"};
+const TYPE_ES={"flight experience":"Experiencia de vuelo","program":"Programa","scholarship":"Beca","museum":"Museo","field trip":"Excursión","remote":"A distancia","competition":"Competencia","club":"Club","launch site":"Sitio de lanzamiento","internship":"Pasantía","school program":"Programa escolar","paid job":"Trabajo remunerado","tour":"Recorrido","summer program":"Programa de verano","paid research internship":"Pasantía de investigación remunerada","festival":"Festival","volunteer":"Voluntariado","exhibit":"Exhibición","conference":"Conferencia","challenge":"Reto","outreach":"Divulgación","paid summer program":"Programa de verano remunerado","volunteer program":"Programa de voluntariado","paid internship":"Pasantía remunerada","academy preview":"Vistazo a la academia"};
 function typeEs(t){return String(t||"").split(" / ").map((p,i)=>{const es=TYPE_ES[p.toLowerCase()]||p;return i===0?es:es.charAt(0).toLowerCase()+es.slice(1)}).join(" / ")}
 const MONTH_ES={Jan:"ene",Feb:"feb",Mar:"mar",Apr:"abr",May:"may",Jun:"jun",Jul:"jul",Aug:"ago",Sep:"sep",Oct:"oct",Nov:"nov",Dec:"dic"};
 function verifiedEs(v){const p=String(v||"").split(" ");return (MONTH_ES[p[0]]||p[0])+(p[1]?" "+p[1]:"")}
@@ -471,7 +475,7 @@ const c=Object.assign({},o,{desc:o.desc_es||o.desc_en,statusText:o.status?(o.sta
 // The calendar add-on reads calendar.label, so hand it the Spanish label when there is one.
 if(o.calendar&&o.calendar.label_es){c.calendar=Object.assign({},o.calendar,{label:o.calendar.label_es})}
 return c}):[];
-const CATS=[{id:"all",label:"Todas las categorías"},{id:"aviation",label:"Aviación y aeroespacial"},{id:"biotech",label:"Biotecnología y salud"},{id:"chemistry",label:"Química"},{id:"physics",label:"Física y matemáticas"},{id:"cyber",label:"Ciberseguridad y computación"},{id:"environment",label:"Medio ambiente"},{id:"stem",label:"STEM e investigación"},{id:"leadership",label:"Liderazgo"},{id:"national",label:"Nacionales y academias"},{id:"marin",label:"Solo Condado de Marin"}];
+const CATS=[{id:"all",label:"Todas las categorías"},{id:"aviation",label:"Aviación y ciencias aeroespaciales"},{id:"biotech",label:"Biotecnología, salud y ciencias de la vida"},{id:"chemistry",label:"Química"},{id:"physics",label:"Física y matemáticas"},{id:"cyber",label:"Ciberseguridad e informática"},{id:"environment",label:"Ciencias ambientales y de campo"},{id:"stem",label:"STEM e investigación"},{id:"leadership",label:"Liderazgo"},{id:"national",label:"Nacionales y academias"},{id:"marin",label:"Solo condado de Marin"}];
 const AGE_GROUPS=[{key:"middle",label:"Escuela intermedia",sub:"Grados 6-8",grades:[6,7,8]},{key:"early",label:"Preparatoria, primeros años",sub:"Grados 9-10",grades:[9,10]},{key:"upper",label:"Preparatoria, últimos años",sub:"Grados 11-12",grades:[11,12]}];
 let activeCat="all",activeAge="all";
 const pillRow=document.getElementById("pill-row");
@@ -492,14 +496,14 @@ function wordMatch(hay,q){if(!q)return true;
 const words=plain(hay).split(/[^a-z0-9+#]+/).filter(Boolean);
 return plain(q).split(/\s+/).filter(Boolean).every(tok=>
 tok.length<=2?words.some(w=>w===tok):words.some(w=>w.indexOf(tok)===0))}
-const CL={aviation:"Aviación y aeroespacial",biotech:"Biotecnología y salud",chemistry:"Química",physics:"Física y matemáticas",cyber:"Ciberseguridad y computación",environment:"Medio ambiente",stem:"STEM e investigación",leadership:"Liderazgo"};
-const ACCESS={solo:"Empieza por tu cuenta",parent:"Con tu padre, madre o tutor",school:"A través de tu escuela"};
-const LOC={marin:"Condado de Marin",near:"Cerca de Marin",bay:"Área de la Bahía",school:"En tu escuela",online:"En línea",travel:"Requiere viajar"};
+const CL={aviation:"Aviación y ciencias aeroespaciales",biotech:"Biotecnología y salud",chemistry:"Química",physics:"Física y matemáticas",cyber:"Ciberseguridad e informática",environment:"Ciencias ambientales",stem:"STEM e investigación",leadership:"Liderazgo"};
+const ACCESS={solo:"Empieza por tu cuenta",parent:"Padre, madre o tutor legal",school:"A través de tu escuela"};
+const LOC={marin:"Condado de Marin",near:"Cerca del condado de Marin",bay:"Área de la Bahía",school:"En tu escuela",online:"En línea",travel:"Requiere viajar"};
 function matchesFilters(item){const q=document.getElementById("search").value.trim();const ag=activeAge==="all"?[6,7,8,9,10,11,12]:activeAge==="middle"?[6,7,8]:activeAge==="early"?[9,10]:[11,12];return item.grades.some(g=>ag.includes(g))&&(activeCat==="all"||item.cat===activeCat||(activeCat==="marin"&&item.loc==="marin")||(activeCat==="national"&&item.national))&&wordMatch([item.name,item.desc,CL[item.cat]||item.cat,item.typeText,item.costText].join(" "),q)}
 // The colour is chosen from the English cost in data.js; the words shown are Spanish.
 function cc(c){if(!c)return"";if(c.indexOf("Free")===0)return"meta-free";if(c.indexOf("Paid")===0)return"meta-earn";return""}
 function gradeRange(g){const lo=Math.min.apply(null,g),hi=Math.max.apply(null,g);return lo===hi?("Grado "+lo):("Grados "+lo+"-"+hi)}
-function cardHTML(item,idx){return '<div class="card'+(item.loc==="marin"?" marin-card":"")+'" style="animation-delay:'+(idx*30)+'ms"><div class="card-header"><h3 class="card-name">'+item.name+'</h3><span class="badge badge-'+item.cat+'">'+(CL[item.cat]||item.cat)+'</span></div><div class="card-desc">'+item.desc+'</div><div class="card-meta"><span class="meta-tag meta-grades">'+gradeRange(item.grades)+'</span><span class="meta-tag">'+item.typeText+'</span><span class="meta-tag '+cc(item.cost)+'">'+item.costText+'</span>'+(item.loc?'<span class="meta-tag '+(item.loc==="marin"?"meta-marin":"meta-loc")+'">'+LOC[item.loc]+'</span>':'')+(item.access?'<span class="meta-tag meta-access">'+ACCESS[item.access]+'</span>':'')+'</div>'+(item.statusText?'<div class="card-status">'+item.statusText+'</div>':'')+'<div class="card-foot"><a class="card-link" href="'+item.url+'" target="_blank" rel="noopener">Visitar sitio web</a>'+(item.verified?'<span class="card-verified">Revisado: '+verifiedEs(item.verified)+'</span>':'')+'</div></div>'}
+function cardHTML(item,idx){return '<div class="card'+(item.loc==="marin"?" marin-card":"")+'" style="animation-delay:'+(idx*30)+'ms"><div class="card-header"><h3 class="card-name">'+item.name+'</h3><span class="badge badge-'+item.cat+'">'+(CL[item.cat]||item.cat)+'</span></div><div class="card-desc">'+item.desc+'</div><div class="card-meta"><span class="meta-tag meta-grades">'+gradeRange(item.grades)+'</span><span class="meta-tag">'+item.typeText+'</span><span class="meta-tag '+cc(item.cost)+'">'+item.costText+'</span>'+(item.loc?'<span class="meta-tag '+(item.loc==="marin"?"meta-marin":"meta-loc")+'">'+LOC[item.loc]+'</span>':'')+(item.access?'<span class="meta-tag meta-access">'+ACCESS[item.access]+'</span>':'')+'</div>'+(item.statusText?'<div class="card-status">'+item.statusText+'</div>':'')+'<div class="card-foot"><a class="card-link" href="'+item.url+'" target="_blank" rel="noopener">Visitar el sitio web</a>'+(item.verified?'<span class="card-verified">Verificado: '+verifiedEs(item.verified)+'</span>':'')+'</div></div>'}
 // The calendar add-on (../calendar.js) writes its button text in English.
 // This relabels the buttons after they are drawn, without changing calendar.js.
 function calendarEs(){document.querySelectorAll("#output .msn-calendar-menu").forEach(m=>{
@@ -517,8 +521,8 @@ if(group){html+='<div class="age-section-header"><div><h2 class="age-section-tit
 html+='<div class="cards">'+items.map(cardHTML).join("")+'</div></div>'}
 const total=items.length;
 const filtered=activeCat!=="all"||activeAge!=="all"||document.getElementById("search").value.trim()!=="";
-document.getElementById("result-count").innerHTML=(total>0?'<span>Mostrando <strong>'+total+'</strong> oportunidad'+(total===1?"":"es")+'</span>':'<span></span>')+'<button type="button" class="clear-filters" onclick="clearFilters()"'+(filtered?"":" hidden")+'>Quitar filtros</button>';
-out.innerHTML=html||'<div class="empty"><div class="empty-icon" aria-hidden="true">&#x2315;</div><h2>Sin resultados</h2><p>Prueba con una búsqueda más corta o quita los filtros.</p></div>';
+document.getElementById("result-count").innerHTML=(total>0?'<span>Mostrando <strong>'+total+'</strong> oportunidad'+(total===1?"":"es")+'</span>':'<span></span>')+'<button type="button" class="clear-filters" onclick="clearFilters()"'+(filtered?"":" hidden")+'>Borrar filtros</button>';
+out.innerHTML=html||'<div class="empty"><div class="empty-icon" aria-hidden="true">&#x2315;</div><h2>Sin resultados</h2><p>Prueba con una búsqueda más corta o borra los filtros.</p></div>';
 // Calendar add-on: attach buttons after the cards are rendered, then relabel them.
 if(window.MSNCalendar){window.MSNCalendar.addButtons(items);calendarEs()}
 }
